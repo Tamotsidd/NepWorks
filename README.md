@@ -56,6 +56,7 @@ Every screen is crafted to provide a smooth workflow while maintaining a clean v
 ## 🛠️ Tool Used
 
 - Figma
+- MS Word
 
 ---
 
