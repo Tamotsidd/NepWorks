@@ -18,7 +18,7 @@ Every screen is crafted to provide a smooth workflow while maintaining a clean v
 
 ## 🔗 Figma Prototype
 
-**Design Link:** https://your-figma-link-here
+**Design Link:** https://www.figma.com/design/Ylazdwk0nUxtXn1iSVNlq9/Untitled?node-id=0-1&t=cbdDpb2RldMnmmmx-1
 
 **Prototype Link:** https://your-figma-link-here
 
