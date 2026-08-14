@@ -20,7 +20,7 @@ Every screen is crafted to provide a smooth workflow while maintaining a clean v
 
 **Design Link:** https://www.figma.com/design/Ylazdwk0nUxtXn1iSVNlq9/Untitled?node-id=0-1&t=cbdDpb2RldMnmmmx-1
 
-**Prototype Link:** https://your-figma-link-here
+**Prototype Link:** https://www.figma.com/proto/Ylazdwk0nUxtXn1iSVNlq9/Untitled?node-id=1-2276&p=f&viewport=201%2C331%2C0.09&t=aFFYtcGBHu4unoZr-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=1%3A2276&page-id=0%3A1
 
 ---
 
